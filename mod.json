@@ -1,0 +1,11 @@
+{
+    "geode": "v3.0.0",
+    "gd": {
+        "android": "2.207"
+    },
+    "id": "yourname.myfirstmod",
+    "name": "My First Mod",
+    "version": "1.0.0",
+    "developer": "You"
+}
+
